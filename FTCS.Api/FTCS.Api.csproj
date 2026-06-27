@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FTCS.TransactionIntake\FTCS.TransactionIntake.csproj" />
+    <ProjectReference Include="..\FTCS.StateMachine\FTCS.StateMachine.csproj" />
+    <ProjectReference Include="..\FTCS.Ledger\FTCS.Ledger.csproj" />
+    <ProjectReference Include="..\FTCS.PaymentExecution\FTCS.PaymentExecution.csproj" />
+    <ProjectReference Include="..\FTCS.Idempotency\FTCS.Idempotency.csproj" />
+    <ProjectReference Include="..\FTCS.Reconciliation\FTCS.Reconciliation.csproj" />
+    <ProjectReference Include="..\FTCS.Recovery\FTCS.Recovery.csproj" />
+    <ProjectReference Include="..\FTCS.BackgroundJobs\FTCS.BackgroundJobs.csproj" />
+    <ProjectReference Include="..\FTCS.Observability\FTCS.Observability.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,6 @@
+@FTCS.Api_HostAddress = http://localhost:5206
+
+GET {{FTCS.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

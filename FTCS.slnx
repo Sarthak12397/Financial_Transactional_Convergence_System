@@ -1,0 +1,12 @@
+<Solution>
+  <Project Path="FTCS.Api/FTCS.Api.csproj" />
+  <Project Path="FTCS.BackgroundJobs/FTCS.BackgroundJobs.csproj" />
+  <Project Path="FTCS.Idempotency/FTCS.Idempotency.csproj" />
+  <Project Path="FTCS.Ledger/FTCS.Ledger.csproj" />
+  <Project Path="FTCS.Observability/FTCS.Observability.csproj" />
+  <Project Path="FTCS.PaymentExecution/FTCS.PaymentExecution.csproj" />
+  <Project Path="FTCS.Reconciliation/FTCS.Reconciliation.csproj" />
+  <Project Path="FTCS.Recovery/FTCS.Recovery.csproj" />
+  <Project Path="FTCS.StateMachine/FTCS.StateMachine.csproj" />
+  <Project Path="FTCS.TransactionIntake/FTCS.TransactionIntake.csproj" />
+</Solution>

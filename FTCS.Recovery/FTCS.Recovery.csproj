@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\FTCS.Ledger\FTCS.Ledger.csproj" />
+    <ProjectReference Include="..\FTCS.StateMachine\FTCS.StateMachine.csproj" />
+    <ProjectReference Include="..\FTCS.PaymentExecution\FTCS.PaymentExecution.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>

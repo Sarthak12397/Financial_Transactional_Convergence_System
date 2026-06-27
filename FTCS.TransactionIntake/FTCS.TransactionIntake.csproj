@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\FTCS.Idempotency\FTCS.Idempotency.csproj" />
+    <ProjectReference Include="..\FTCS.StateMachine\FTCS.StateMachine.csproj" />
+    <ProjectReference Include="..\FTCS.Ledger\FTCS.Ledger.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>
